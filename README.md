@@ -217,6 +217,6 @@ This project is released under the [MIT License](LICENSE). Feel free to modify a
 ## ✉️ Contact & Support
 
 For queries, support, or bug reporting:
-* **Author / Lead Developer:** Your Name
-* **GitHub:** [@your-username](https://github.com/your-username)
-* **Email:** developer@example.com
+* **Author / Lead Developer:** Joseph Adel Adip
+* **GitHub:** [@josephadel23400](https://github.com/josephadel23400)
+* **Email:** josephadel020@gmail.com
